@@ -1,4 +1,4 @@
-name = "cdnjs-api-worker"
+name = "api-server"
 main = "src/index.ts"
 send_metrics = false
 compatibility_date = "2022-10-31"
